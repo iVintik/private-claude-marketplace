@@ -23,8 +23,8 @@
     },
     {
       "name": "plugin-ops",
-      "description": "Plugin lifecycle management — issue tracking, health audits, optimization, fixing, releasing, and marketplace operations for Claude Code plugins",
-      "version": "1.9.0",
+      "description": "Plugin lifecycle management — health audits, optimization, releasing, and marketplace operations for Claude Code plugins",
+      "version": "1.10.0",
       "author": {
         "name": "iVintik"
       },
@@ -164,7 +164,7 @@
     {
       "name": "improve-loop",
       "description": "Builds and runs a multi-round product-quality loop: free critics on lenses you choose, phase map with backlog and progress, builders in parallel git worktrees, independent checks and verification, until every lens reaches the bar. Opus thinks, Sonnet builds (per-role overrides; Fable for creative work only on confirmation). Ships a PreToolUse guard against unscoped pkill/killall.",
-      "version": "0.2.1",
+      "version": "0.5.0",
       "author": {
         "name": "iVintik"
       },
